@@ -75,6 +75,8 @@
 .pf-project-card:hover { transform: translateY(-3px); border-color: #c8d2d9; box-shadow: 0 14px 32px rgba(25, 43, 58, .07); }
 .pf-project-visual { position: relative; display: flex; height: 182px; align-items: center; justify-content: center; overflow: hidden; background: #edf1f2; }
 .pf-project-visual::before { position: absolute; inset: 0; content: ""; opacity: .42; background-image: radial-gradient(#a8b4bb 0.6px, transparent 0.6px); background-size: 13px 13px; mask-image: linear-gradient(to bottom, black, transparent); }
+.tone-elo .pf-project-visual { background: linear-gradient(135deg, #e0f1ed, #e8edf8); }
+.visual-elo { position: relative; width: min(70%, 280px); }
 .tone-trace .pf-project-visual { background: linear-gradient(135deg, #e6eeec, #e6ebf3); }
 .tone-hookrelay .pf-project-visual { background: linear-gradient(135deg, #e9edf5, #e5eeeb); }
 .tone-ledger .pf-project-visual { background: linear-gradient(135deg, #eef0e6, #e8eee7); }

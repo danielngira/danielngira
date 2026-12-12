@@ -15,6 +15,15 @@ type Project = {
 const projects: Project[] = [
   {
     number: "01",
+    name: "Sports Elo",
+    type: "Sports analytics · In progress",
+    summary: "Compare NBA teams across eras and track how their ratings change after each game.",
+    details: "I built a Python pipeline that published over 136,000 game-level and weekly Elo records to PostgreSQL. A Go API serves the data with filtering, pagination, and Redis caching.",
+    stack: ["Go", "Python", "Polars", "PostgreSQL", "Redis"],
+    tone: "elo",
+  },
+  {
+    number: "02",
     name: "TraceLens",
     type: "Developer tooling · In progress",
     summary: "Find out what changes when an API gets busy.",
@@ -25,7 +34,7 @@ const projects: Project[] = [
     tone: "trace",
   },
   {
-    number: "02",
+    number: "03",
     name: "HookRelay",
     type: "Backend reliability · In progress",
     summary: "Make webhook delivery behavior visible and repeatable.",
@@ -36,7 +45,7 @@ const projects: Project[] = [
     tone: "hookrelay",
   },
   {
-    number: "03",
+    number: "04",
     name: "Ledger",
     type: "Full-stack application · In progress",
     summary: "A finance app designed around a reliable data layer.",
@@ -47,7 +56,7 @@ const projects: Project[] = [
     tone: "ledger",
   },
   {
-    number: "04",
+    number: "05",
     name: "LEGv8 / ARM64 simulator",
     type: "Computer architecture · Completed",
     summary: "Make processor behavior visible, one cycle at a time.",
@@ -58,7 +67,7 @@ const projects: Project[] = [
     tone: "systems",
   },
   {
-    number: "05",
+    number: "06",
     name: "Accessibility reporting",
     type: "Workflow automation · Completed",
     summary: "Turn a two-hour monthly report into a five-minute workflow.",
@@ -69,7 +78,7 @@ const projects: Project[] = [
     tone: "automation",
   },
   {
-    number: "06",
+    number: "07",
     name: "College Life Simulator",
     type: "Interactive application · Completed",
     summary: "A small simulation about decisions, schedules, and time.",
@@ -80,7 +89,7 @@ const projects: Project[] = [
     tone: "play",
   },
   {
-    number: "07",
+    number: "08",
     name: "Word search solver",
     type: "Algorithms · Completed",
     summary: "A focused exercise in search and constraint handling.",
@@ -198,6 +207,17 @@ function ProjectCard({ project }: { project: Project }) {
 }
 
 function ProjectVisual({ tone }: { tone: string }) {
+  if (tone === "elo") return (
+    <svg className="visual-elo" viewBox="0 0 240 88" fill="none">
+      <path d="M4 16H236 M4 44H236 M4 72H236" stroke="#a5b8c4" strokeDasharray="4 4" />
+      <g strokeWidth="3" strokeLinejoin="round">
+        <path d="M4 28L32 36 60 24 88 30 116 52 144 46 172 64 200 54 236 70" stroke="#5472cd" />
+        <path d="M4 74L32 56 60 62 88 46 116 38 144 20 172 32 200 24 236 8" stroke="#208373" />
+      </g>
+      <circle cx="236" cy="70" r="4" fill="#5472cd" />
+      <circle cx="236" cy="8" r="4" fill="#208373" />
+    </svg>
+  );
   if (tone === "trace") return <div className="visual-trace"><i /><i /><i /><i /><i /><span>p95</span></div>;
   if (tone === "hookrelay") return <div className="visual-hookrelay"><span>EVENT</span><i>→</i><b>QUEUE</b><i>→</i><span>DELIVERY</span><small>retry · backoff</small></div>;
   if (tone === "ledger") return <div className="visual-ledger"><div className="ledger-card"><span>NET WORTH</span><b>$12,480</b><i>↗ 8.2%</i></div><div className="ledger-lines"><i /><i /><i /></div></div>;

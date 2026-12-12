@@ -22,6 +22,10 @@ Designed and provisioned modular AWS infrastructure with CDK in TypeScript. Buil
 
 ## Selected projects
 
+**Sports Elo**
+* Built a Go REST API with Chi and pgx to explore historical NBA results and compare team Elo ratings across seasons. Added filtering, pagination, and Redis caching.
+* Published over 136,000 game-level and weekly rating records from Parquet to PostgreSQL using Python and Polars. Transactional upserts let the pipeline rerun without duplicating records.
+
 **Ledger**
 * Building a full-stack personal finance application with React, TypeScript, Node.js, Express, PostgreSQL, and Drizzle ORM, with APIs for managing financial accounts and transactions.
 * Implemented request validation, centralized error handling, pagination, database migrations and seeding, automated API/service tests, and Docker-based local development with environment-specific configuration.
@@ -45,7 +49,7 @@ Designed and provisioned modular AWS infrastructure with CDK in TypeScript. Buil
 **Accessibility Reporting Automation**
 * Automated monthly accessibility reporting using Python, pandas, the Siteimprove API, and the Google Sheets API to retrieve,
 clean, and publish standardized compliance reports.
-* Reduced report preparation from approximately two hours to under five minutes, minimizing manualformatting andtranscription
+* Reduced report preparation from approximately two hours to under five minutes, minimizing manual formatting and transcription
 errors.
 
 **College Life Simulator**  
@@ -76,13 +80,14 @@ errors.
 * Implemented the rules and game-state logic for Reversi in C, including move validation, piece flipping, turn progression, and end-game detection.
 * Built a terminal-based user interface for displaying the board and supporting interactive gameplay.
 
-## Tech stack
+## Technical skills
 
-**Languages:** Python, C, JavaScript, TypeScript, HTML, CSS, C++  
-**Frontend:** React, React Native, Tailwind CSS  
-**Backend & Data:** Node.js, Express, Django, PostgreSQL, Drizzle, Supabase, REST  
-**Cloud & DevOps:** AWS CDK, EC2, ECS, IAM, S3, RDS, Lambda, CloudFront, Docker & Docker Compose, GitHub Actions  
-**Libraries & Tools:** pandas, Axios, Jest, Supertest, Zod, Pytest
+- **Languages** — Python, Go, TypeScript, JavaScript, SQL, C, C++
+- **Frontend** — React, React Native, HTML, CSS, Tailwind CSS
+- **Backend** — Node.js, Express.js, Chi, Django, REST APIs, Zod, Axios
+- **Databases and data tools** — PostgreSQL, Redis, Supabase, pgx, Drizzle ORM, Prisma, Atlas, Polars, pandas
+- **Infrastructure and DevOps** — AWS (EC2, ECS, IAM, S3, RDS, Lambda, CloudFront), Terraform, AWS CDK, Docker, Docker Compose, Linux/Unix, Git, GitHub Actions, CI/CD
+- **Testing and performance** — Jest, Supertest, pytest, k6
 
 ## Contact
 
