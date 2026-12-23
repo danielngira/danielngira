@@ -16,7 +16,7 @@ Run the same load test before and after an API change, then compare tail latency
 **[HookRelay](https://github.com/danielngira/hookrelay)** · `TypeScript` `BullMQ` `Redis` `PostgreSQL`<br>
 Simulate webhook failures locally, inspect signed delivery attempts, and replay them to see how retry timing affects delivery.
 
-**[LEGv8 / ARM64 simulator](https://github.com/danielngira/computer-architecture-lab-2)** · `C++`<br>
+**[LEGv8 / ARM64 simulator](https://github.com/danielngira/computer-architecture-lab-2)** · `C`<br>
 Trace instructions through a five-stage processor pipeline to see where stalls occur and how data forwarding and caching affect execution.
 
 ### Full-stack & product engineering
@@ -52,7 +52,7 @@ I automated the monthly process of collecting and cleaning Siteimprove data, cut
 
 | Area | Technologies |
 | --- | --- |
-| Languages | Go, TypeScript, Python, JavaScript, SQL, C, C++ |
+| Languages | Go, TypeScript, Python, JavaScript, SQL, C, Rust |
 | Frontend & mobile | React, React Native, Tailwind CSS, Vite |
 | Backend | Node.js, Express, Chi, Django, Zod |
 | Data | PostgreSQL, Redis, Supabase, Drizzle ORM, pgx, Polars, pandas |
